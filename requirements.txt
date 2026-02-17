@@ -1,0 +1,25 @@
+requests
+pandas
+colorama
+python-dotenv
+pyarrow
+
+# google-cloud-aiplatform
+# google-cloud-bigquery
+# google-cloud-storage
+# db-dtypes
+# pandas-gbq
+
+# ML Libraries for training pipeline
+scikit-learn
+xgboost
+joblib
+matplotlib
+seaborn
+fastapi
+uvicorn
+
+
+
+feast
+pyarrow
